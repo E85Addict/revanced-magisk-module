@@ -115,12 +115,12 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
 
 [Discord]
-enabled = true
+enabled = false
 enable-update-checks = true
 build-mode = "both"
 include-stock = "split"
-rv-brand = "Venus"
-patches-source = "VenusIsJaded/Venus-Patches"
+rv-brand = "Bettercord"
+patches-source = "Kevz-ozz/Bettercord-Patches"
 patches-version = "dev" 
 cli-source = "MorpheApp/morphe-desktop"
 github_release-dlurl = "https://github.com/E85Addict/APKs/releases/tag/com.discord"
